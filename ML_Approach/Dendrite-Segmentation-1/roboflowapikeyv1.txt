@@ -1,0 +1,8 @@
+!pip install roboflow
+
+from roboflow import Roboflow
+rf = Roboflow(api_key="h91eWpgNBTXTgijT7IiR")
+project = rf.workspace("motis-workspace").project("dendrite-segmentation")
+version = project.version(1)
+dataset = version.download("yolov8")
+                

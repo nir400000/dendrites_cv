@@ -1,0 +1,12 @@
+names:
+- dendrite
+nc: 1
+roboflow:
+  license: Private
+  project: dendrite-segmentation
+  url: https://app.roboflow.com/motis-workspace/dendrite-segmentation/1
+  version: 1
+  workspace: motis-workspace
+test: ../test/images
+train: ../train/images
+val: ../valid/images
